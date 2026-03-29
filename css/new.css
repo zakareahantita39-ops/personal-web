@@ -1,0 +1,162 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+    
+    
+}
+
+
+.login {
+    /* background-color:rgb(238,159,121); */
+    background-image: url(https://ucarecdn.com/555e00fd-6d50-42e7-b088-816766890ebc/-/quality/smart/-/format/auto/-/resize/960x/bgwithgradient.png);
+    background-repeat: repeat;
+    height: 750px;
+    width: 700px;
+    padding: 40px 25px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 500px;
+    border-radius: 80px;
+    box-shadow: 50px;
+    margin-top: 20px;
+    
+    
+}
+.login .singin {
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+   
+ 
+}
+.login .singin h1 {
+    font-size: 70px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+ 
+}
+.login .singin h2{
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.login .singin .sing1 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 25px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing1 input {
+    border-radius: 17px;
+    font-size: 17px;
+    height: 35px;
+    text-align: center;
+}
+
+.login .singin .sing3 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing3 input{
+    border-radius: 20px;
+    font-size: 17px;
+    height: 35px;
+    width: 500px;
+    text-align: center;
+}
+.login .singin .sing4 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing4 input{
+border-radius: 20px;
+font-size: 17px;
+height: 35px;
+width: 350px;
+text-align: center;
+}
+.login .singin .sing5 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing5 input {
+    border-radius: 20px;
+    text-align: center;
+    font-size: 17px;
+    height: 35px;
+    width: 500px;
+
+}
+.login .singin .sing6 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing6 input {
+    border-radius: 20px;
+    font-size: 17px;
+    text-align: center;
+    height: 35px;
+    width: 500px;
+
+}
+.login .singin .sing7 {
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+}
+.login .singin .sing7 input {
+    text-align: center;
+    
+}
+.login .singin .sing8 button {
+    font-size: 30px;
+    width: 150px;
+    border-radius: 50px;
+    border-style: double;
+    cursor: pointer;
+    background-color: rgb(100,132,195);
+    margin-bottom: 35px;
+}
+.login .singin .sing8 button:hover {
+    background-color: rgb(152,129,131);
+    transition: 1.1s;
+
+}
+.login .singin .sing8 button ::after{
+    content: "";
+    position: absolute;
+    transition: 1.1s;
+    scale: 1.1s;
+    
+}
+.login .singin .sing8 button ::before{
+    content: "";
+    position: absolute;
+transition: 1.1s;
+scale: 1.1s;
+}
+
+
